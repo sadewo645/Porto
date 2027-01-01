@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, Arial, sans-serif">
+  <rect width="800" height="500" fill="#ffffff"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#111827">YOLOv8 Nano lorry detection on 270 field frames</text>
+  <text x="40" y="78" font-size="15" fill="#4b5563">Detection ratio by lighting condition (thesis test, 3 × 3 lighting and distance design)</text>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="420" x2="760" y2="420" stroke="#9ca3af"/>
+    <line x1="90" y1="345" x2="760" y2="345"/>
+    <line x1="90" y1="270" x2="760" y2="270"/>
+    <line x1="90" y1="195" x2="760" y2="195"/>
+    <line x1="90" y1="120" x2="760" y2="120"/>
+  </g>
+  <g font-size="13" fill="#6b7280" text-anchor="end">
+    <text x="80" y="424">0%</text><text x="80" y="349">25%</text><text x="80" y="274">50%</text><text x="80" y="199">75%</text><text x="80" y="124">100%</text>
+  </g>
+  <!-- scale: 100% = 300px, baseline y=420 -->
+  <rect x="150" y="199.2" width="120" height="220.8" rx="6" fill="#9db0e8"/>
+  <rect x="365" y="171.9" width="120" height="248.1" rx="6" fill="#6d8dff"/>
+  <rect x="580" y="129.6" width="120" height="290.4" rx="6" fill="#3b5bdb"/>
+  <g font-size="20" font-weight="700" fill="#111827" text-anchor="middle">
+    <text x="210" y="189">73.6%</text><text x="425" y="162">82.7%</text><text x="640" y="120">96.8%</text>
+  </g>
+  <g font-size="15" fill="#374151" text-anchor="middle">
+    <text x="210" y="445">Lighting 1 (daylight)</text><text x="425" y="445">Lighting 2</text><text x="640" y="445">Lighting 3 (best)</text>
+  </g>
+  <text x="40" y="484" font-size="13" fill="#6b7280">Trained on 530 hand-labeled + 5,195 model-assisted Roboflow images · first model 92.0% mAP@50</text>
+</svg>
